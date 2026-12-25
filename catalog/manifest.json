@@ -1,0 +1,1969 @@
+{
+  "baseURL": null,
+  "catalog": {
+    "bytes": 1450123,
+    "path": "airports.json",
+    "sha256": "64ae5a985cd604ba533073631885e39ae7458f8502c81fef06e0b47946458354"
+  },
+  "catalogVersion": "2026.10.10.4",
+  "documents": [
+    {
+      "bytes": 256328,
+      "id": "4MN2",
+      "path": null,
+      "sha256": "171195cd58305203cf6be1099f01cd3fbd403fade5d41545ed3cd95738e8e092",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-03/4MN2%20GA%20Airport%20Fact%20Sheet%2020250325.pdf"
+    },
+    {
+      "bytes": 362326,
+      "id": "EINN",
+      "path": null,
+      "sha256": "3b75b2d4bfb63904747197edbd0f4c985eb006c45fb8d5cb26357cf08b64fffd",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-10/EINN%20GA%20Airport%20Fact%20Sheet%2020261004.pdf"
+    },
+    {
+      "bytes": 375317,
+      "id": "K0S7",
+      "path": null,
+      "sha256": "70dbe88f04fe1736fceed7a731b8af0eafb8f4d3492b3926535aba4b338190b0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/k0s7_ga_airport_fact_sheet_20250123.pdf"
+    },
+    {
+      "bytes": 494980,
+      "id": "K12D",
+      "path": null,
+      "sha256": "61c05b32e6b90c1688b458d6a31540d6d572fb499cdfc0a185e7ca7658980bf3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-05/k12d_ga_airport_fact_sheet_20250522.pdf"
+    },
+    {
+      "bytes": 535454,
+      "id": "K1S1",
+      "path": null,
+      "sha256": "a85f0fb31d6519c7393e6dfa50a00e6a16b89b7b6d89c676a3b5a7f3a2639c52",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/k1s1_ga_airport_fact_sheet_20251110.pdf"
+    },
+    {
+      "bytes": 398729,
+      "id": "K59B",
+      "path": null,
+      "sha256": "fbbd0509b0df63bc51d2f24ee29ec64e9fadd60e344fd5b64155b426164ffa83",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/k59b_ga_airport_fact_sheet_20260629.pdf"
+    },
+    {
+      "bytes": 294894,
+      "id": "K5T9",
+      "path": null,
+      "sha256": "4d586a264c0af65075437095de2550d7b884ca6ff384b79e41e74cfb20910e1e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/K5T9%20GA%20Airport%20Fact%20Sheet%2020251216.pdf"
+    },
+    {
+      "bytes": 298035,
+      "id": "KABE",
+      "path": null,
+      "sha256": "627fc3dd49ec485b03c825cd2e302160840f128c8ce24692efe6768d975356b7",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KABE%20GA%20Airport%20Fact%20Sheet%2020251120.pdf"
+    },
+    {
+      "bytes": 285925,
+      "id": "KABQ",
+      "path": null,
+      "sha256": "5eb0de87ba28e96880842fd257948c43c55c3136d3eece4219f035027aff1e7d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KABQ%20GA%20Airport%20Fact%20Sheet%2020251021.pdf"
+    },
+    {
+      "bytes": 289775,
+      "id": "KADS",
+      "path": null,
+      "sha256": "4e44b8e5b04046dba11fdda9cd345c903e07ef694295b5305e46a06d34351b8f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KADS%20GA%20Airport%20Fact%20Sheet%2020251106.pdf"
+    },
+    {
+      "bytes": 298148,
+      "id": "KAFW",
+      "path": null,
+      "sha256": "51edc3af3a93307bedb94a7f91e4fe21eadcebc0a6a7a7e00aff93b3f95f9b64",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KAFW%20GA%20Airport%20Fact%20Sheet%2020251106.pdf"
+    },
+    {
+      "bytes": 320966,
+      "id": "KALB",
+      "path": null,
+      "sha256": "994c01ab6463e0ac3e3b63c02fad5ad71c28233e88b98367a64f2fb3f68dbe8f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KALB%20GA%20Airport%20Fact%20Sheet%2020251121.pdf"
+    },
+    {
+      "bytes": 295602,
+      "id": "KAMA",
+      "path": null,
+      "sha256": "65fa7d4459901081edc2a606a9cd234b89ba8750f561b571abb4b464cb4e06ce",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KAMA%20GA%20Airport%20Fact%20Sheet%2020251223.pdf"
+    },
+    {
+      "bytes": 323297,
+      "id": "KANJ",
+      "path": null,
+      "sha256": "05ee27afcd3d08f589fa63cc5523a572e5e0cd32204fe921ab04714a2308f90e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KANJ%20GA%20Airport%20Fact%20Sheet%2020260326.pdf"
+    },
+    {
+      "bytes": 285649,
+      "id": "KAPA",
+      "path": null,
+      "sha256": "1e5e5aad621246cc22ea6c36f9934b8fcf1ee6f0a7063baf5ef7556f0bcdab15",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KAPA%20GA%20Airport%20Fact%20Sheet%2020260528.pdf"
+    },
+    {
+      "bytes": 326020,
+      "id": "KAPF",
+      "path": null,
+      "sha256": "5fbb6de4b30b19ba2c0714f188ae67020495c8dd3c49a4112ff053a0787423fd",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KAPF%20GA%20Airport%20Fact%20Sheet%2020260528.pdf"
+    },
+    {
+      "bytes": 338154,
+      "id": "KART",
+      "path": null,
+      "sha256": "55fbf2045e8e600b88e5210948d2981c601fe338e3ea2804294567592001f216",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KART%20GA%20Airport%20Fact%20Sheet%2020251216.pdf"
+    },
+    {
+      "bytes": 544885,
+      "id": "KATL",
+      "path": null,
+      "sha256": "a787ff228f1da1829b6e46d0a0fae050de8667c8df78babbe35aba7da812d252",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/katl_ga_airport_fact_sheet_20250130.pdf"
+    },
+    {
+      "bytes": 294432,
+      "id": "KATW",
+      "path": null,
+      "sha256": "4787c9dcc6191dc2dd4fd40022307eb68dbcb09ae90c84fe4496ba3dc067f285",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KATW%20GA%20Airport%20Fact%20Sheet%2020260624.pdf"
+    },
+    {
+      "bytes": 309805,
+      "id": "KAUS",
+      "path": null,
+      "sha256": "bc984832479c9ffa78b1db5348a625ea54aa17872f891523f32a2e6592cf8650",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-07/KAUS%20GA%20Airport%20Fact%20Sheet%2020240717.pdf"
+    },
+    {
+      "bytes": 479678,
+      "id": "KAVP",
+      "path": null,
+      "sha256": "a4afef2b6b7968a02a71447e9d235c5257369f4db234a094668fe2e0d770ba95",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/kavp_ga_airport_fact_sheet_20251120.pdf"
+    },
+    {
+      "bytes": 328352,
+      "id": "KBCT",
+      "path": null,
+      "sha256": "4b46824fbf76abd0c5435efbd69a63fff8c85b3766e33a05c70379f59d48a21f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KBCT%20GA%20Airport%20Fact%20Sheet%2020251113.pdf"
+    },
+    {
+      "bytes": 434187,
+      "id": "KBDE",
+      "path": null,
+      "sha256": "5689f34f7dd44fa20563a9e1c18e5af9941fc714e4cd22cb2947da202ec5205d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-06/kbde_ga_airport_fact_sheet_20250602.pdf"
+    },
+    {
+      "bytes": 330726,
+      "id": "KBDL",
+      "path": null,
+      "sha256": "59124d7d2d28531885471d9cd64ca0ad38feb3d5bc147332262403ad6b45a5c0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KBDL%20GA%20Airport%20Fact%20Sheet%2020260218.pdf"
+    },
+    {
+      "bytes": 432828,
+      "id": "KBDR",
+      "path": null,
+      "sha256": "10fc4ca2067f13a5b0e3570db3438fee8d85c9ea97eda0a308da388ca168c6c9",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kbdr_ga_airport_fact_sheet_20251223.pdf"
+    },
+    {
+      "bytes": 286102,
+      "id": "KBED",
+      "path": null,
+      "sha256": "998fa0ecf074d66f7bffdddff10c8ea20d8dc35c82af411ea6f43ec2119823db",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KBED%20GA%20Airport%20Fact%20Sheet%2020260219.pdf"
+    },
+    {
+      "bytes": 276025,
+      "id": "KBFI",
+      "path": null,
+      "sha256": "ff7931e017e89d35177b7732248797a1ed65fcee308a23d8b0147f5e6358a37b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/KBFI%20GA%20Airport%20Fact%20Sheet%2020260123.pdf"
+    },
+    {
+      "bytes": 628439,
+      "id": "KBFM",
+      "path": null,
+      "sha256": "e304d56f9aba2a4ac5258dc8a431ab55227779786ed7f2e2aa5c5540f5fb3241",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kbfm_ga_airport_fact_sheet_20251223.pdf"
+    },
+    {
+      "bytes": 475900,
+      "id": "KBGR",
+      "path": null,
+      "sha256": "85383337d1b649125133b4fb5a617629947476352e9b9ad7f22e6978652e0ef5",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KBGR%20GA%20Airport%20Fact%20Sheet%2020260506.pdf"
+    },
+    {
+      "bytes": 319144,
+      "id": "KBHM",
+      "path": null,
+      "sha256": "c606b4197b9e34a0333268526202ef9b0804eca3486f19fe2a3441df47acd5d3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KBHM%20GA%20Airport%20Fact%20Sheet%2020251120.pdf"
+    },
+    {
+      "bytes": 295891,
+      "id": "KBJC",
+      "path": null,
+      "sha256": "d0987193d1878960e01dd22eb2d7f39f43d10090bc3d7298b46c14b0241118bf",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/KBJC%20GA%20Airport%20Fact%20Sheet%2020260117_0.pdf"
+    },
+    {
+      "bytes": 288156,
+      "id": "KBLI",
+      "path": null,
+      "sha256": "742632c6b3e8b2492e1554967c2e912c4cd598ee5b23e8f92930a5ca795adbd7",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KBLI%20GA%20Airport%20Fact%20Sheet%2020260318.pdf"
+    },
+    {
+      "bytes": 289505,
+      "id": "KBNA",
+      "path": null,
+      "sha256": "29336fbd8f043a710e31964accb8ebfc4c429ae17144942b2f99409481e54cf3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KBNA%20GA%20Airport%20Fact%20Sheet%2020260617.pdf"
+    },
+    {
+      "bytes": 391703,
+      "id": "KBOI",
+      "path": null,
+      "sha256": "e5959c2f1bebd215ab2716c8966b8b7226f9c4f203fee6669d61200242146e62",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KBOI%20GA%20Airport%20Fact%20Sheet%2020251021.pdf"
+    },
+    {
+      "bytes": 232710,
+      "id": "KBOS",
+      "path": null,
+      "sha256": "74ff140eaf24b806b3d56d5cede5a12369a379de14cbe33f5fa3557b99fb68b9",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KBOS%20GA%20Airport%20Fact%20Sheet%2020251219.pdf"
+    },
+    {
+      "bytes": 411167,
+      "id": "KBPT",
+      "path": null,
+      "sha256": "c914642037fb9287c03d6dcd8b34b68cc27cfd618e157fe15f348b3dd0b1f013",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/kbpt_ga_airport_fact_sheet_20251023.pdf"
+    },
+    {
+      "bytes": 405268,
+      "id": "KBRO",
+      "path": null,
+      "sha256": "71d6109a20b151978feef5d2332e4d4b345da7d4fb77f8154b759b03698b27cb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KBRO%20GA%20Airport%20Fact%20Sheet%2020251216.pdf"
+    },
+    {
+      "bytes": 436055,
+      "id": "KBTL",
+      "path": null,
+      "sha256": "ef38cffb7fd9ccfbc02f82dba2ec4b0422cbc2d68bcd3892e08a07ba86ed1b85",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/kbtl_ga_airport_fact_sheet_20260105_0.pdf"
+    },
+    {
+      "bytes": 309615,
+      "id": "KBTR",
+      "path": null,
+      "sha256": "95aedb982c4c4d68ddef1931cbe9b6c1c611444d8b1de8e7b7c9977504f7f034",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KBTR%20GA%20Airport%20Fact%20Sheet%2020251114.pdf"
+    },
+    {
+      "bytes": 292327,
+      "id": "KBTV",
+      "path": null,
+      "sha256": "57176feb210910fc48cc752d179e601de9dfd6ee5d4795691bd34c1ad9184c89",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KBTV%20GA%20Airport%20Fact%20Sheet%2020251031.pdf"
+    },
+    {
+      "bytes": 482431,
+      "id": "KBUF",
+      "path": null,
+      "sha256": "06e0a6f3bdf84fe1c8954e8cdab5e1ef654e36ff410b00dad525bdd40a41d023",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-09/KBUF%20GA%20Airport%20Fact%20Sheet%2020260917.pdf"
+    },
+    {
+      "bytes": 450617,
+      "id": "KBVS",
+      "path": null,
+      "sha256": "1d0bd830cb9726ce58cd08dfd1b9f00cf824ab90f6bd3cae710f65b5202d2345",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kbvs_ga_airport_fact_sheet_20251230.pdf"
+    },
+    {
+      "bytes": 482371,
+      "id": "KBVY",
+      "path": null,
+      "sha256": "2b414b25278fc50c3ae2752d260886251b791f993967613f64ac6bd52a1c324d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/kbvy_ga_airport_fact_sheet_20260104.pdf"
+    },
+    {
+      "bytes": 475236,
+      "id": "KBWI",
+      "path": null,
+      "sha256": "7f04e14f27671a337b3997f9fd38ff3b223db4e439c991f17e021eba20613b8e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-11/kbwi_ga_airport_fact_sheet_20241114.pdf"
+    },
+    {
+      "bytes": 300153,
+      "id": "KBZN",
+      "path": null,
+      "sha256": "5a7043d42138c411112e03ae3c887e3c9cfcddf41295f84c8f0a53b68199b74e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KBZN%20GA%20Airport%20Fact%20Sheet%2020251031.pdf"
+    },
+    {
+      "bytes": 397930,
+      "id": "KCAE",
+      "path": null,
+      "sha256": "a8882b44b43d9cb2e11f6588ca6f11a18f33bd6c80163bc1cb6499d59e0d7daa",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KCAE%20GA%20Airport%20Fact%20Sheet%2020251231.pdf"
+    },
+    {
+      "bytes": 477990,
+      "id": "KCAK",
+      "path": null,
+      "sha256": "907930f18635787ab27ee31a29d5e9bf1b984b628b1fa5b6e3d714d41d8c6ff9",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/kcak_ga_airport_fact_sheet_20251105.pdf"
+    },
+    {
+      "bytes": 450983,
+      "id": "KCEF",
+      "path": null,
+      "sha256": "3cbf0469534f417058eaae1641d6e54117b5ad937446e0d4a4339a2e101dff0d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/kcef_ga_airport_fact_sheet_20260219.pdf"
+    },
+    {
+      "bytes": 289820,
+      "id": "KCHA",
+      "path": null,
+      "sha256": "c938e81df0c80b3d3c42d78f4f6668b3d8e4cc2e530eb3b316999fe95a633ef5",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KCHA%20GA%20Airport%20Fact%20Sheet%2020260330.pdf"
+    },
+    {
+      "bytes": 300446,
+      "id": "KCHS",
+      "path": null,
+      "sha256": "4d13bd074faa5b29e8e401fc6b2b86982bb7747ac3433c16f548341295dc6822",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KCHS%20GA%20Airport%20Fact%20Sheet%2020251027.pdf"
+    },
+    {
+      "bytes": 481802,
+      "id": "KCIU",
+      "path": null,
+      "sha256": "e5bf8e4c99bc8b7469b9a3a9a6b9e726071487c5a7dc6a9c57a5cadc50a937a3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/kciu_ga_airport_fact_sheet_20260326.pdf"
+    },
+    {
+      "bytes": 287639,
+      "id": "KCLE",
+      "path": null,
+      "sha256": "6faa12659bea1c213155f7fa301422fa69e90eb0f6070a90537189acb67eee72",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KCLE%20Airport%20Fact%20Sheet%2020260304.pdf"
+    },
+    {
+      "bytes": 330766,
+      "id": "KCLM",
+      "path": null,
+      "sha256": "619fade81d7772a82ad1c2e3be0c019860850697e5cbea6142874a9e32a699f0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KCLM%20GA%20Airport%20Fact%20Sheet%2020260326.pdf"
+    },
+    {
+      "bytes": 285469,
+      "id": "KCLT",
+      "path": null,
+      "sha256": "e0560d24a731829b91787eff3f750d1e70b4eace16190d69b6bf11ce03c63447",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KCLT%20Airport%20Fact%20Sheet%2020251214.pdf"
+    },
+    {
+      "bytes": 313684,
+      "id": "KCMH",
+      "path": null,
+      "sha256": "822346e71956446994d1b00c013e28421bda15c6a3925b492be171d80bc39e68",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KCMH%20GA%20Airport%20Fact%20Sheet%2020251124.pdf"
+    },
+    {
+      "bytes": 398588,
+      "id": "KCMI",
+      "path": null,
+      "sha256": "543bc195f6028a99e4908964315351614c16167a90688d47de4ce4cfb5bda6a6",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-08/KCMI%20GA%20Airport%20Fact%20Sheet%2020260805.pdf"
+    },
+    {
+      "bytes": 348663,
+      "id": "KCOE",
+      "path": null,
+      "sha256": "193f5ade346d02f35e3205dcc6f8c111606e184a9f7dbcd83423eb0b8ada0222",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/kcoe_ga_airport_fact_sheet_20260209.pdf"
+    },
+    {
+      "bytes": 304647,
+      "id": "KCOS",
+      "path": null,
+      "sha256": "539b6c0baaf60d19b4209d3872d86bcf4f17bd446bb84a484d624474bfebaadb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/KCOS%20GA%20Airport%20Fact%20Sheet%2020260123.pdf"
+    },
+    {
+      "bytes": 284986,
+      "id": "KCPR",
+      "path": null,
+      "sha256": "45ec8abae7b1864fe685ba8c0a1097d35055ab3b0bde717300efbb4e9f8f3e58",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-09/KCPR%20GA%20Airport%20Fact%20Sheet%2020260901.pdf"
+    },
+    {
+      "bytes": 629034,
+      "id": "KCQF",
+      "path": null,
+      "sha256": "a11b671259274d217e3ec79a6016dcf04aa958f4d38427851cd1d97647cdd25e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/kcqf_ga_airport_fact_sheet_20260611.pdf"
+    },
+    {
+      "bytes": 288085,
+      "id": "KCRQ",
+      "path": null,
+      "sha256": "b7d76e3661afb969596d726c259998895f21e624aa478af18380278d54c880da",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KCRQ%20GA%20Airport%20Fact%20Sheet%2020260204.pdf"
+    },
+    {
+      "bytes": 395163,
+      "id": "KCRW",
+      "path": null,
+      "sha256": "3a7a3c8e8f65b803fe420b5460b49f277210c42c7789f6ecdc39cba82039342e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kcrw_ga_airport_fact_sheet_20251231.pdf"
+    },
+    {
+      "bytes": 301559,
+      "id": "KCTB",
+      "path": null,
+      "sha256": "b8a0b8d3b7eaafa2a087207a6f93ae4d850623f22c6f316258a11adb1984ab55",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KCTB%20GA%20Airport%20Fact%20Sheet%2020251022.pdf"
+    },
+    {
+      "bytes": 297832,
+      "id": "KCVG",
+      "path": null,
+      "sha256": "c29a9e26c87d3b6f4bf79fe3eec1338dad4b167eb29ce7dc9c776af3a9ec2a6a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KCVG%20GA%20Airport%20Fact%20Sheet%2020251213.pdf"
+    },
+    {
+      "bytes": 290976,
+      "id": "KCXL",
+      "path": null,
+      "sha256": "9e285cbdadeb000ba5bc90c6f2c5a0bb8570d4fa00f93fb113ffdafbbdfc6ebc",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KCXL%20GA%20Airport%20Fact%20Sheet%2020260325.pdf"
+    },
+    {
+      "bytes": 329812,
+      "id": "KDAB",
+      "path": null,
+      "sha256": "2f6750565d99dd663e9cb68d8e9f2b1814d28448eef873cd4469b3fbeceb575d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KDAB%20GA%20Airport%20Fact%20Sheet%2020251027.pdf"
+    },
+    {
+      "bytes": 286928,
+      "id": "KDAL",
+      "path": null,
+      "sha256": "542b34d91628c921c65143162ac98a7811201e016554fc469e80eb7abaf2fe07",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KDAL%20GA%20Airport%20Fact%20Sheet%2020251105.pdf"
+    },
+    {
+      "bytes": 264275,
+      "id": "KDAY",
+      "path": null,
+      "sha256": "0d2d49f7557ce06124c191da8bcb08b7dbfad1cdbfb60648978856fa7c3dd0aa",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KDAY%20GA%20Airport%20Fact%20Sheet%2020251105.pdf"
+    },
+    {
+      "bytes": 437897,
+      "id": "KDEN",
+      "path": null,
+      "sha256": "6b6fa032c49fadc9f829a024958d326a9b58d03b589d8696ec56d7e402d33d8f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/kden_ga_airport_fact_sheet_20260518.pdf"
+    },
+    {
+      "bytes": 313822,
+      "id": "KDET",
+      "path": null,
+      "sha256": "f935d2c598e44e4c4a2c95afcaf29fada54d08066a4354a56e940ab9bd552d3b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KDET%20GA%20Airport%20Fact%20Sheet%2020260507.pdf"
+    },
+    {
+      "bytes": 318889,
+      "id": "KDFW",
+      "path": null,
+      "sha256": "11702aad9a5105a786ef397a071383e514ec2ad26ae6b5cdf0349e3c3ba401cd",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KDFW%20GA%20Airport%20Fact%20Sheet%2020251112.pdf"
+    },
+    {
+      "bytes": 413731,
+      "id": "KDJT",
+      "path": null,
+      "sha256": "ee8ef1fad342c262d42e4a1a844a3308afcc9a58c5f5eb542c9b5f8f58fc582e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-07/KDJT%20GA%20Airport%20Fact%20Sheet%2020260715.pdf"
+    },
+    {
+      "bytes": 314332,
+      "id": "KDLH",
+      "path": null,
+      "sha256": "49ca1b118b39033641b23de4f6fe69d86f8a713f1242d1888a69f8cfa512a226",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KDLH%20GA%20Airport%20Fact%20Sheet%2020260618.pdf"
+    },
+    {
+      "bytes": 501120,
+      "id": "KDNA",
+      "path": null,
+      "sha256": "48c81626ceb2f97ac04b99dba2bae11b12ec8207a747b2205c77d0c99d796ab7",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-07/kdna_ga_airport_fact_sheet_20240725.pdf"
+    },
+    {
+      "bytes": 375009,
+      "id": "KDPA",
+      "path": null,
+      "sha256": "398530ea83b88abeb9eb90c9e882bbcf5b41e54afdd3fef5ff58db41a323b25a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KDPA%20GA%20Airport%20Fact%20Sheet%2020251212.pdf"
+    },
+    {
+      "bytes": 279939,
+      "id": "KDRT",
+      "path": null,
+      "sha256": "36695e0d5490470a62102d81ddedc529e85cc634dfffcd7943272481431cb9f1",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KDRT%20GA%20Airport%20Fact%20Sheet%2020251216.pdf"
+    },
+    {
+      "bytes": 318269,
+      "id": "KDSM",
+      "path": null,
+      "sha256": "84bce7d27e52cc38f03f5b5b9de015971c3ab2b696be41addf75cf566c3ad935",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KDSM%20GA%20Airport%20Fact%20Sheet%2020251213.pdf"
+    },
+    {
+      "bytes": 336427,
+      "id": "KDTW",
+      "path": null,
+      "sha256": "974141f04da2bb94d741327f0a713b70a8e5cf1b612404cec933c349a344e118",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KDTW%20GA%20Airport%20Fact%20Sheet%2020251201.pdf"
+    },
+    {
+      "bytes": 553722,
+      "id": "KDYT",
+      "path": null,
+      "sha256": "91f73476186be9b85247914f74e2be3ccd44a0932c250f2521c0458dc11b73ad",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/kdyt_ga_airport_fact_sheet_20260623.pdf"
+    },
+    {
+      "bytes": 446570,
+      "id": "KEBG",
+      "path": null,
+      "sha256": "c6a387a5429a22d73298e7f5386a798cd8031e07b868cddddac340a081fbac87",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kebg_ga_airport_fact_sheet_20251211.pdf"
+    },
+    {
+      "bytes": 299730,
+      "id": "KEGE",
+      "path": null,
+      "sha256": "4aba167bbbc68a20a2b784ebcd4414d42e766736addd3395d8bd655ec4b6370c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-09/KEGE%20GA%20Airport%20Fact%20Sheet%2020260901.pdf"
+    },
+    {
+      "bytes": 280725,
+      "id": "KELP",
+      "path": null,
+      "sha256": "a08fdf87e2b3d6c9d4b20015b97700a906d2bee8c5e4052d85fcb2be2d559e36",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KELP%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 523559,
+      "id": "KEPM",
+      "path": null,
+      "sha256": "8ca5e77b54c6c3561d6a0a37babb7885b427afcfc265f12c91d2ba3b940220d2",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/kepm_ga_airport_fact_sheet_20260107.pdf"
+    },
+    {
+      "bytes": 459800,
+      "id": "KERI",
+      "path": null,
+      "sha256": "10ded1b8b35e28948fad3c5da62fe83a20ba1e9604a4ac9757390cec90e43985",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-07/keri_ga_airport_fact_sheet_20240725.pdf"
+    },
+    {
+      "bytes": 520490,
+      "id": "KEWB",
+      "path": null,
+      "sha256": "444619baf3f55379d72f83debbd27fcddee58c96c1d01636adc0d22d57d94513",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kewb_ga_airport_fact_sheet_20251223.pdf"
+    },
+    {
+      "bytes": 321046,
+      "id": "KEWR",
+      "path": null,
+      "sha256": "da4b64c9cb68e64eb70d296b01e7b8303dda6676da11c6140679fa620f1eb78b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KEWR%20GA%20Airport%20Fact%20Sheet%2020260316.pdf"
+    },
+    {
+      "bytes": 403266,
+      "id": "KEYW",
+      "path": null,
+      "sha256": "b24b02f78853e6b54cb7ef506ecbde4d6cb528d4db63bfb52223ef854e51e1a8",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-11/keyw_ga_airport_fact_sheet_20241121.pdf"
+    },
+    {
+      "bytes": 350927,
+      "id": "KFAR",
+      "path": null,
+      "sha256": "a4b366baafc55b1f561b028301540861f11e5ddd487573dbf8797d8823ff9af3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KFAR%20GA%20Airport%20Fact%20Sheet%2020251201.pdf"
+    },
+    {
+      "bytes": 295540,
+      "id": "KFHR",
+      "path": null,
+      "sha256": "825b4136fad95073822111b5cc727e1cc6dc4262d122533a5a34589e937dd2eb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KFHR%20GA%20Airport%20Fact%20Sheet%2020260318_0.pdf"
+    },
+    {
+      "bytes": 257592,
+      "id": "KFLL",
+      "path": null,
+      "sha256": "d99aaa06cd286872973be79636cf80324ebffd78e259abed40684e9d6186e266",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KFLL%20GA%20Airport%20Fact%20Sheet%2020251204.pdf"
+    },
+    {
+      "bytes": 317006,
+      "id": "KFOK",
+      "path": null,
+      "sha256": "f812b7958a30d8dfc505af8913bf3a11477a6e00e89d293e901c65c90e24ea6a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KFOK%20GA%20Airport%20Fact%20Sheet%2020251121.pdf"
+    },
+    {
+      "bytes": 312478,
+      "id": "KFPR",
+      "path": null,
+      "sha256": "6c09425aea6e0bda22a0181406cef75cd9fb4c894ffa7a70cca07cb9563a05ac",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KFPR%20GA%20Airport%20Fact%20Sheet%2020260507.pdf"
+    },
+    {
+      "bytes": 303065,
+      "id": "KFRG",
+      "path": null,
+      "sha256": "bddc35b30db78472d49d60b38ec23fe00cd644bf83367f731a052421629c6684",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KFRG%20GA%20Airport%20Fact%20Sheet%2020251118.pdf"
+    },
+    {
+      "bytes": 460482,
+      "id": "KFSD",
+      "path": null,
+      "sha256": "bc86eb366149b089b1ef7dbd17c5984b118c704af5ddab02cdd192923d032a0a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KFSD%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 285174,
+      "id": "KFTW",
+      "path": null,
+      "sha256": "11c9fb37fc3c6cee056cb5921df0c8dee0835ab9f19fef5daf794bd3c4270572",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KFTW%20GA%20Airport%20Fact%20Sheet%2020251105.pdf"
+    },
+    {
+      "bytes": 506903,
+      "id": "KFTY",
+      "path": null,
+      "sha256": "152e26d661a1cb83c9c47194dd8a8d7dea322f9584335bac8ddd17c0f31e5745",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-11/kfty_ga_airport_fact_sheet_20241118.pdf"
+    },
+    {
+      "bytes": 265739,
+      "id": "KFWA",
+      "path": null,
+      "sha256": "fe716808e2a49c2223d93c5a21b0301ae1529e258bc08ae47bda174125624ef6",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KFWA%20GA%20Airport%20Fact%20Sheet%2020260617.pdf"
+    },
+    {
+      "bytes": 278873,
+      "id": "KFXE",
+      "path": null,
+      "sha256": "fec411253b606ae6b842c255170a7368acacffda1fa430e361cd50e7e5f5194d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KFXE%20GA%20Airport%20Fact%20Sheet%2020251204.pdf"
+    },
+    {
+      "bytes": 591495,
+      "id": "KGAO",
+      "path": null,
+      "sha256": "8c05e794d60433566e73a3d4b6be189290b375994c1b5ec0849bc232e8538446",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/kgao_ga_airport_fact_sheet_20260612.pdf"
+    },
+    {
+      "bytes": 255937,
+      "id": "KGEG",
+      "path": null,
+      "sha256": "8e2517287b989200bf5f527d7986e4d2d00e733abd42cb55b6b64dd5de9c480f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-12/KGEG%20GA%20Airport%20Fact%20Sheet%2020241212.pdf"
+    },
+    {
+      "bytes": 335650,
+      "id": "KGFK",
+      "path": null,
+      "sha256": "fbf68a58f9c05745ea542275c952a990da83b4963c1e24b86cfbeb172c8dbe60",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KGFK%20GA%20Airport%20Fact%20Sheet%2020251201.pdf"
+    },
+    {
+      "bytes": 534809,
+      "id": "KGON",
+      "path": null,
+      "sha256": "9ee6572ee0026d147f8ae3e0b62717f38f6e99fb547a809d775ee0e0fbc349b5",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kgon_ga_airport_fact_sheet_20251231.pdf"
+    },
+    {
+      "bytes": 292631,
+      "id": "KGPI",
+      "path": null,
+      "sha256": "eff1119b6bb41d75e109e932deb14b7cbaf0b0c8505ce3d6f66b23df2c1d22f3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KGPI%20GA%20Airport%20Fact%20Sheet%2020260514.pdf"
+    },
+    {
+      "bytes": 323763,
+      "id": "KGRB",
+      "path": null,
+      "sha256": "18b26964816592ff5845874cbc4d288f69eded0adade7fd4dddd33f093874f10",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KGRB%20GA%20Airport%20Fact%20Sheet%2020251212.pdf"
+    },
+    {
+      "bytes": 311082,
+      "id": "KGRR",
+      "path": null,
+      "sha256": "16d7f5dc479fc4405db5924b04b98f7c8d4e73c68b0c0a3eabe1fcb1211eda40",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KGRR%20GA%20Airport%20Fact%20Sheet%2020251125.pdf"
+    },
+    {
+      "bytes": 324784,
+      "id": "KGSO",
+      "path": null,
+      "sha256": "7cc7230af34960d40d54ca1fc7963a24edcbaa6d86470b5ce9af720abd0ae345",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KGSO%20GA%20Airport%20Fact%20Sheet%2020251209_0.pdf"
+    },
+    {
+      "bytes": 287532,
+      "id": "KGSP",
+      "path": null,
+      "sha256": "b16a24acc30570499f7aec7ad51d9bd3dfeb4b7830c1f044cd240e7e99f7d39e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KGSP%20GA%20Airport%20Fact%20Sheet%2020251125.pdf"
+    },
+    {
+      "bytes": 286079,
+      "id": "KGTF",
+      "path": null,
+      "sha256": "633cf011b9806881a836e6db6a96d1a5119d0fd581b5d4b4d5095f790c217e32",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KGTF%20GA%20Airport%20Fact%20Sheet%2020251031.pdf"
+    },
+    {
+      "bytes": 294878,
+      "id": "KGYY",
+      "path": null,
+      "sha256": "7b21806794e3e38b63465422fa878a298bb6b018b716faaec743255b56a57b8a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KGYY%20GA%20Airport%20Fact%20Sheet%2020260304.pdf"
+    },
+    {
+      "bytes": 391123,
+      "id": "KH28",
+      "path": null,
+      "sha256": "0039f0174873b462e81d5a0bb5de9cc44f895d4bb1d6a4f82268ce752b149892",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/kh28_ga_airport_fact_sheet_20251022.pdf"
+    },
+    {
+      "bytes": 482868,
+      "id": "KHEF",
+      "path": null,
+      "sha256": "6fdddb86afb2024574460c52ebb3c4d197aa2548c6f94e786ea55cbdd6794bda",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-05/khef_ga_airport_fact_sheet_20250529.pdf"
+    },
+    {
+      "bytes": 346122,
+      "id": "KHIO",
+      "path": null,
+      "sha256": "6dc9239d364c1a11307cc36059f58bfe27562b37ab3dc835164d96d5527f1342",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-09/KHIO%20GA%20Airport%20Fact%20Sheet%2020260914.pdf"
+    },
+    {
+      "bytes": 395252,
+      "id": "KHLN",
+      "path": null,
+      "sha256": "9a909c5519e06e3785978500ca21f521e59729ddcf61d7842c9edd964b560d27",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/khln_ga_airport_fact_sheet_20251031.pdf"
+    },
+    {
+      "bytes": 244382,
+      "id": "KHOU",
+      "path": null,
+      "sha256": "9346f5d80d845e32b42cb7faf443539900e6c9d783934656650ddf3a36af3abb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KHOU%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 283630,
+      "id": "KHPN",
+      "path": null,
+      "sha256": "0d2070a7845c065bc96a96fdb8c26190b921706aa065bf362ee88cb3d1493693",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KHPN%20GA%20Airport%20Fact%20Sheet%2020260316.pdf"
+    },
+    {
+      "bytes": 398596,
+      "id": "KHQM",
+      "path": null,
+      "sha256": "161211bfde9c88180faf8b3e8f0591e7957e1d21b259b0ad7ea3d41ce0fd4352",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/khqm_ga_airport_fact_sheet_20260514.pdf"
+    },
+    {
+      "bytes": 461304,
+      "id": "KHSV",
+      "path": null,
+      "sha256": "ee47d36e350781e9a6f2eb03d851f7629f8a653d3f25363f110e554c0d1bd4c8",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/khsv_ga_airport_fact_sheet_20251022.pdf"
+    },
+    {
+      "bytes": 475368,
+      "id": "KHUM",
+      "path": null,
+      "sha256": "425d2fbd04faf631d43208ba6c83b820266c00035ccbcf8a162d0e01e16cc425",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/khum_ga_airport_fact_sheet_20260612.pdf"
+    },
+    {
+      "bytes": 458690,
+      "id": "KHYA",
+      "path": null,
+      "sha256": "481f4b32ae9848c52d00a9fbe0d48909cc78d5cf31e5ad59cb8ea3081e6494a1",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/khya_ga_airport_fact_sheet_20260622.pdf"
+    },
+    {
+      "bytes": 286712,
+      "id": "KIAD",
+      "path": null,
+      "sha256": "2512b7a971d54f237c0baec237827c983a4348a10acff867281f58e799a6f00a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/KIAD%20GA%20Airport%20Fact%20Sheet%2020260117.pdf"
+    },
+    {
+      "bytes": 607977,
+      "id": "KIAG",
+      "path": null,
+      "sha256": "30a2057a81948f2ba215c8277ce5cb779ec7ba65378b9cca7936b626900bd23e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-09/KIAG%20GA%20Airport%20Fact%20Sheet%2020260917.pdf"
+    },
+    {
+      "bytes": 296377,
+      "id": "KIAH",
+      "path": null,
+      "sha256": "f5033d590fd886a8d0de6829fc57858d84a86c5235b9bd737895cd6e253ee5c7",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KIAH%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 330597,
+      "id": "KICT",
+      "path": null,
+      "sha256": "3d943f8458abad638dd5cfeb7429ffc5179842ba2d6dadb21ecf1a9947ae1198",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KICT%20GA%20Airport%20Fact%20Sheet%2020260204_1.pdf"
+    },
+    {
+      "bytes": 481329,
+      "id": "KILG",
+      "path": null,
+      "sha256": "3f231e96e6f14f379fbb57ac8dede0c67ddee57d79e892bde2a9e43dd959eace",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/kilg_ga_airport_fact_sheet_20250131.pdf"
+    },
+    {
+      "bytes": 291760,
+      "id": "KILM",
+      "path": null,
+      "sha256": "fd2bd9b8535db11ba39e5987414e1894b40acc9202bd4625f473165295d12648",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KILM%20GA%20%20Airport%20Fact%20Sheet%2020251204.pdf"
+    },
+    {
+      "bytes": 444981,
+      "id": "KIND",
+      "path": null,
+      "sha256": "cf0c3bd03d4f0893be9a6ef5f5e02ee732fcc919395fe9784aff6199095165c3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KIND%20GA%20Airport%20Fact%20Sheet%2020260511.pdf"
+    },
+    {
+      "bytes": 380757,
+      "id": "KINL",
+      "path": null,
+      "sha256": "69b81a9a5b7194e92dece30b6bab832f22d4d63e550d8bf2b4f904287953c5e0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-11/kinl_ga_airport_fact_sheet_20241120.pdf"
+    },
+    {
+      "bytes": 441772,
+      "id": "KINT",
+      "path": null,
+      "sha256": "eb02c04f4052d5cb67d463da47f2b6190c763e2eed82bfc085e7c2e50f17505c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kint_ga_airport_fact_sheet_20251214.pdf"
+    },
+    {
+      "bytes": 353086,
+      "id": "KISP",
+      "path": null,
+      "sha256": "050f5ab5c3f642de158bbe440d3846cdb2ea68cb24f64e3798fdbeaaa0ff41de",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KISP%20GA%20Airport%20Fact%20Sheet%2020251121.pdf"
+    },
+    {
+      "bytes": 305779,
+      "id": "KIWA",
+      "path": null,
+      "sha256": "00c96596185d8d11dfc542a1f960372a97d74e0495b45457af50d6bd8cc634a1",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KIWA%20GA%20Airport%20Fact%20Sheet%2020260612.pdf"
+    },
+    {
+      "bytes": 508645,
+      "id": "KJAN",
+      "path": null,
+      "sha256": "08e6c562d861646cc9c0b79412b2a347143b24e51c1098a88a71a890bc00b03a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/kjan_ga_airport_fact_sheet_20260326.pdf"
+    },
+    {
+      "bytes": 341056,
+      "id": "KJAX",
+      "path": null,
+      "sha256": "910b3a6a69d6c0e1ec7adb4399439faf224ff59337895f151e72c03794e6a9e4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KJAX%20Airport%20Fact%20Sheet%2020251205.pdf"
+    },
+    {
+      "bytes": 374981,
+      "id": "KJFK",
+      "path": null,
+      "sha256": "02a57d24e8c471d7c5228de80bdbadb82d38c7e4a37a926c66169f6c9875e5b0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KJFK%20GA%20Airport%20Fact%20Sheet%2020251118.pdf"
+    },
+    {
+      "bytes": 425157,
+      "id": "KJKA",
+      "path": null,
+      "sha256": "d898d1748de75d74baa6639b55717f04d901318ac4c911d1bdbfb727ea0e86aa",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/kjka_ga_airport_fact_sheet_20260107.pdf"
+    },
+    {
+      "bytes": 322988,
+      "id": "KLAL",
+      "path": null,
+      "sha256": "451d79efa4091c3f56858b31f2eaac92b1a4a9519458bd2aea7fa49b45f1f0da",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KLAL%20GA%20Airport%20Fact%20Sheet%2020251125.pdf"
+    },
+    {
+      "bytes": 662134,
+      "id": "KLAN",
+      "path": null,
+      "sha256": "cd20b000e433466765b8d1f0be5ffefd5b84296d62ab040cf3182413ba402522",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-04/klan_ga_airport_fact_sheet_20260428.pdf"
+    },
+    {
+      "bytes": 294482,
+      "id": "KLAS",
+      "path": null,
+      "sha256": "1397e898ba0b26db702ce4ab97f2359055b26592c8a1987f36ddd2934f97d90c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KLAS%20GA%20Airport%20Fact%20Sheet%2020260204.pdf"
+    },
+    {
+      "bytes": 340508,
+      "id": "KLAX",
+      "path": null,
+      "sha256": "4d26d9e653b8d91af5bf24cc11615cf6690db4e9af7e366c64bfaf3a76c876a7",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KLAX%20GA%20Airport%20Fact%20Sheet%2020251217.pdf"
+    },
+    {
+      "bytes": 322603,
+      "id": "KLBB",
+      "path": null,
+      "sha256": "122f0e1cbcaf6aa3df376615025dfb6d9de43a16f854bc70591bc1264c8509fe",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-07/KLBB%20GA%20Airport%20Fact%20Sheet%2020260717.pdf"
+    },
+    {
+      "bytes": 334048,
+      "id": "KLEE",
+      "path": null,
+      "sha256": "a89b993ba796f0f312b57e930a7cc895bb52f5b020cafab14569b4e55696ce85",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KLEE%20GA%20Airport%20Fact%20Sheet%2020251024.pdf"
+    },
+    {
+      "bytes": 303000,
+      "id": "KLEX",
+      "path": null,
+      "sha256": "f9f8c7f470553392d826f3a95e0590fe529e232b7b7ec5b065cc24650aecc864",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KLEX%20GA%20Airport%20Fact%20Sheet%2020251104.pdf"
+    },
+    {
+      "bytes": 308782,
+      "id": "KLFT",
+      "path": null,
+      "sha256": "6265e833a4b88f988e1377afa51f80ee6ef5ad9e77f16a028590da097d5199cc",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KLFT%20GA%20Airport%20Fact%20Sheet%2020260615.pdf"
+    },
+    {
+      "bytes": 429346,
+      "id": "KLGA",
+      "path": null,
+      "sha256": "ab93c5302b4eddff5356e6ffbb8ca5667f7b3fb93d61984ff8d5648bee78a1c9",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KLGA%20GA%20Airport%20Fact%20Sheet%2020251120_0.pdf"
+    },
+    {
+      "bytes": 563494,
+      "id": "KLIT",
+      "path": null,
+      "sha256": "32acb90e384f732c9e28462d789b3d633015243eced5b0ba5a9f834099362204",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/klit_ga_airport_fact_sheet_20260612.pdf"
+    },
+    {
+      "bytes": 321071,
+      "id": "KLRD",
+      "path": null,
+      "sha256": "59909b205d79385772b6889ccf02546162b1e3b62c34516a9bca5594cf717857",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KLRD%20GA%20Airport%20Fact%20Sheet%2020251229.pdf"
+    },
+    {
+      "bytes": 297277,
+      "id": "KLUK",
+      "path": null,
+      "sha256": "65a127887ca0fe8d6a3a3671de37f7d45bc94b1a47375dd7626dbbd03947e6d0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KLUK%20GA%20Airport%20Fact%20Sheet%2020251213.pdf"
+    },
+    {
+      "bytes": 468714,
+      "id": "KLWM",
+      "path": null,
+      "sha256": "5f33ed9e877f911f851a5b9d0194fcd89d7812059e136e5f96483b026c000363",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/klwm_ga_airport_fact_sheet_20260104.pdf"
+    },
+    {
+      "bytes": 329446,
+      "id": "KMAF",
+      "path": null,
+      "sha256": "2c8daadd0753ce8291f45370e52dd1406d73f116a4d072943b7ab5ece3a783af",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KMAF%20GA%20Airport%20Fact%20Sheet%2020251107.pdf"
+    },
+    {
+      "bytes": 261041,
+      "id": "KMBS",
+      "path": null,
+      "sha256": "ddc9467a2b1cb396bab36404a3e47dcb24c3caf34c09c901153a7a57315c79d8",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KMBS%20GA%20Airport%20Fact%20Sheet%2020251208.pdf"
+    },
+    {
+      "bytes": 393307,
+      "id": "KMCI",
+      "path": null,
+      "sha256": "91912754633668aba91e5170598b1eaf899ab07f1fe5bdd2e1f5e67504b479a8",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KMCI%20GA%20Airport%20Fact%20Sheet%2020260301.pdf"
+    },
+    {
+      "bytes": 398220,
+      "id": "KMCN",
+      "path": null,
+      "sha256": "b0cc828f71317f898bfc5a96fa2a83b4be6cce4b741392e20c5e9e035d10da33",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-08/kmcn_ga_airport_fact_sheet_20260806.pdf"
+    },
+    {
+      "bytes": 319115,
+      "id": "KMCO",
+      "path": null,
+      "sha256": "668f97e4b7f854a1352aa0156ddd07756e8814b2eef5f420a261bf45654dee92",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KMCO%20GA%20Airport%20Fact%20Sheet%2020251201.pdf"
+    },
+    {
+      "bytes": 297341,
+      "id": "KMDT",
+      "path": null,
+      "sha256": "0dd6c99b7b344ba3807ea971c4fb513697358a0d28c950a7b743e49e32c0b673",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KMDT%20GA%20Airport%20Fact%20Sheet%2020251120.pdf"
+    },
+    {
+      "bytes": 286428,
+      "id": "KMDW",
+      "path": null,
+      "sha256": "1f4dd7753363f5932bce3da9af8717ea3657299b83ae2224ea5b31cd5cabaae1",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KMDW%20GA%20Airport%20Fact%20Sheet%2020260304.pdf"
+    },
+    {
+      "bytes": 358859,
+      "id": "KMEM",
+      "path": null,
+      "sha256": "78ee561a498cd2b4a8c6e4be5d10d01c432260e48f8e7601bfc41b9efe710b5f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KMEM%20GA%20Airport%20Fact%20Sheet%2020260316.pdf"
+    },
+    {
+      "bytes": 319265,
+      "id": "KMFE",
+      "path": null,
+      "sha256": "b072b5e5c3f1dbae2d480b2b5f8b0dcc8333b837e7c613fa07b2a201bc37d4eb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KMFE%20GA%20Airport%20Fact%20Sheet%2020251211.pdf"
+    },
+    {
+      "bytes": 296583,
+      "id": "KMHT",
+      "path": null,
+      "sha256": "c5dd002893a86769c2767918bdbc86e1fd867552f7e898c17a5c5f721ba80896",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KMHT%20GA%20Airport%20Fact%20Sheet%2020251104.pdf"
+    },
+    {
+      "bytes": 286081,
+      "id": "KMIA",
+      "path": null,
+      "sha256": "3e4d25d52e99ad9f27d041d00b4886773d628db880e173816bcb9f3e8931347b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KMIA%20GA%20Airport%20Fact%20Sheet%2020251209.pdf"
+    },
+    {
+      "bytes": 325252,
+      "id": "KMKC",
+      "path": null,
+      "sha256": "1274316f7f13dad3fceab9ee8b607df8d1c891e1e057dc05b3e29211f3d644fe",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KMKC%20GA%20Airport%20Fact%20Sheet%2020260301.pdf"
+    },
+    {
+      "bytes": 333737,
+      "id": "KMKE",
+      "path": null,
+      "sha256": "2498e417f179f56005d08c76a5abeb10fcbab4ae70cc6e897e0fd67f10c90561",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KMKE%20GA%20Airport%20Fact%20Sheet%2020251212.pdf"
+    },
+    {
+      "bytes": 343672,
+      "id": "KMLB",
+      "path": null,
+      "sha256": "b15cc5968609eb42b5942fe66990ed49499f877d3e18ae1209bc725725331876",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-04/KMLB%20GA%20Airport%20Fact%20Sheet%2020260414.pdf"
+    },
+    {
+      "bytes": 537346,
+      "id": "KMLI",
+      "path": null,
+      "sha256": "9a3950761f668f719f94c348c0669c2d047061e081c2d92b744173938dec84db",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/kmli_ga_airport_fact_sheet_20251120.pdf"
+    },
+    {
+      "bytes": 287325,
+      "id": "KMMU",
+      "path": null,
+      "sha256": "22aef5744b40c1122e944a730a5b0f92a6f92e41e79a3a03da3c1e3858cdc904",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/KMMU%20GA%20Airport%20Fact%20Sheet%2020260116.pdf"
+    },
+    {
+      "bytes": 434231,
+      "id": "KMOB",
+      "path": null,
+      "sha256": "ae1be07336b70e33682017ce727fa16c80d674716d3baee70d95508cff1cd560",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/kmob_ga_airport_fact_sheet_20260105.pdf"
+    },
+    {
+      "bytes": 317489,
+      "id": "KMOT",
+      "path": null,
+      "sha256": "42a63fbda056bb1081cf2b71807e27e1cc2fe7c1bddef284e2b2e56249511fee",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KMOT%20GA%20Airport%20Fact%20Sheet%2020251202.pdf"
+    },
+    {
+      "bytes": 405671,
+      "id": "KMRH",
+      "path": null,
+      "sha256": "71cb9696dd50f9b73c7726c72554fe9ff36f4c2e36b3c5f4414fc4492087874c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/kmrh_ga_airport_fact_sheet_20251203.pdf"
+    },
+    {
+      "bytes": 392236,
+      "id": "KMSP",
+      "path": null,
+      "sha256": "dd4df07c34c8c8dced4f4646516b12c19799899fae0ba1b803b3377dfaa47d0e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KMSP%20GA%20Airport%20Fact%20Sheet%2020251024.pdf"
+    },
+    {
+      "bytes": 439498,
+      "id": "KMSY",
+      "path": null,
+      "sha256": "32de4666cb807f0224570e89e00189d9669eff8dc9b02f44f31500d2ac28c888",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-10/kmsy_ga_airport_fact_sheet_20241023.pdf"
+    },
+    {
+      "bytes": 299579,
+      "id": "KMTH",
+      "path": null,
+      "sha256": "d826db87cf84ef6ced17ad35b4aa0360fd2831e9a90eb8463017c286c7e84736",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KMTH%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 534668,
+      "id": "KMTN",
+      "path": null,
+      "sha256": "fd339dd8a60ff17a28faa9020e4d84d1a59677accd4f3b418d3a5b71880e1722",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/kmtn_ga_airport_fact_sheet_20260506.pdf"
+    },
+    {
+      "bytes": 297297,
+      "id": "KMWH",
+      "path": null,
+      "sha256": "80791f3cb52843ee42264f33b7db77e0bb5ae581055df81ec42ba25295a260b8",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KMWH%20GA%20Airport%20Fact%20Sheet%2020260325.pdf"
+    },
+    {
+      "bytes": 416890,
+      "id": "KMYR",
+      "path": null,
+      "sha256": "29580d25b450eb13652bdabbff6d5bb3ce9a5786dda1789b7bfd967d5e66d62c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/kmyr_ga_airport_fact_sheet_20251027.pdf"
+    },
+    {
+      "bytes": 477199,
+      "id": "KNEW",
+      "path": null,
+      "sha256": "af941789c0d9f9155e572b139bd8f31652154e2681d22a85fda3cb5b3afc4950",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/knew_ga_airport_fact_sheet_20250123.pdf"
+    },
+    {
+      "bytes": 558201,
+      "id": "KNKT",
+      "path": null,
+      "sha256": "9de82c640b38671c4dfdf1c808078c6c10a82ae17a6be73026cf9664d57a1346",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-05/knkt_airport_fact_sheet_20250522.pdf"
+    },
+    {
+      "bytes": 453195,
+      "id": "KNYL",
+      "path": null,
+      "sha256": "3e3b5849ade923d7202ada385719881ac29369c05b9efc2f2e125c10b45a2c92",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-10/knyl_ga_airport_fact_sheet_20241025.pdf"
+    },
+    {
+      "bytes": 432792,
+      "id": "KOAK",
+      "path": null,
+      "sha256": "4a566db87c1efd10d5b8f102126d932a09be1ca33f6c067185bdd5c6c0dd4da4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KOAK%20GA%20Airport%20Fact%20Sheet%2020260527.pdf"
+    },
+    {
+      "bytes": 458531,
+      "id": "KOKC",
+      "path": null,
+      "sha256": "72989ae4ebad89f4c65a3241a8e220d51fbef83f8425c0d887580ec1a2395f10",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-08/KOKC%20GA%20Airport%20Fact%20Sheet%2020260827.pdf"
+    },
+    {
+      "bytes": 400530,
+      "id": "KOLS",
+      "path": null,
+      "sha256": "e8ca517c0e5183c4d3132319d36713c5264e81ad5e12bbb2ca7f9b3f0f9ce8a3",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KOLS%20GA%20Airport%20Fact%20Sheet%2020260224.pdf"
+    },
+    {
+      "bytes": 322814,
+      "id": "KOMA",
+      "path": null,
+      "sha256": "fd323f10511370a0ed684b1f750c6bf2f74ef1f0d91c049eae61b54d2ef049cf",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KOMA%20GA%20Airport%20Fact%20Sheet%2020260301.pdf"
+    },
+    {
+      "bytes": 268140,
+      "id": "KOPF",
+      "path": null,
+      "sha256": "9c95d178998c484da80ec0d48c5606f16b4aefbd61436bcc4e4f7011fe5fbcd9",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KOPF%20GA%20Airport%20Fact%20Sheet%2020251209.pdf"
+    },
+    {
+      "bytes": 298910,
+      "id": "KORD",
+      "path": null,
+      "sha256": "cfd6fc50ae9515efac8f9abc433f2e79296ed1545b999a890bfb5991c502b55e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KORD%20GA%20Airport%20Fact%20Sheet%2020251110.pdf"
+    },
+    {
+      "bytes": 374357,
+      "id": "KORF",
+      "path": null,
+      "sha256": "06756a6babdb91ea2f314acc48f0801aaa3732cc408f0cae0cf0c8a81ec50bac",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KORF%20GA%20Airport%20Fact%20Sheet%2020260611.pdf"
+    },
+    {
+      "bytes": 272503,
+      "id": "KORL",
+      "path": null,
+      "sha256": "5d17b24f2fdffd5d2b36da62525c45748f3945aaae1e15274504751761d534bb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KORL%20GA%20Airport%20Fact%20Sheet%2020251218.pdf"
+    },
+    {
+      "bytes": 305955,
+      "id": "KOXC",
+      "path": null,
+      "sha256": "7a00916f0a6ad97297a9bd0240f463693ff9f9bba79778a7c32e55e944e9fe37",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KOXC%20GA%20Airport%20Fact%20Sheet%2020260203.pdf"
+    },
+    {
+      "bytes": 399630,
+      "id": "KPAE",
+      "path": null,
+      "sha256": "33a0ab2e673774b8f2f65b370d4e7374423aede7d37ed8c70b9f128576c5866f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-04/kpae_ga_airport_fact_sheet_20250401.pdf"
+    },
+    {
+      "bytes": 438527,
+      "id": "KPBG",
+      "path": null,
+      "sha256": "43f9848d11ae87b7ace6150b3ac00816bd67376725e81297713d628e0e79f490",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/kpbg_ga_airport_fact_sheet_20260226.pdf"
+    },
+    {
+      "bytes": 315643,
+      "id": "KPCW",
+      "path": null,
+      "sha256": "99f3f1f950f0ea3c06419ade3c7e600b7d0fccace0900519ba14fc0c6be45104",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KPCW%20GA%20Airport%20Fact%20Sheet%2020260301.pdf"
+    },
+    {
+      "bytes": 555950,
+      "id": "KPDK",
+      "path": null,
+      "sha256": "7354d798fa67fce07d2b1f78c3241bfa114712217994a9651c1d67455d9370ae",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-05/kpdk_ga_airport_fact_sheet_20240506.pdf"
+    },
+    {
+      "bytes": 329432,
+      "id": "KPDX",
+      "path": null,
+      "sha256": "03bfda62cc28492650e7dc03f32b5aed48a1ba6f4d26d70176fa2f2b6a142feb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KPDX%20GA%20Airport%20Fact%20Sheet%2020260318.pdf"
+    },
+    {
+      "bytes": 438973,
+      "id": "KPHL",
+      "path": null,
+      "sha256": "b4ba503ece3c7b516625706afbbe9fac5249576f68c24232a0f001d8ec0c8234",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-03/kphl_ga_airport_fact_sheet_20250311.pdf"
+    },
+    {
+      "bytes": 317883,
+      "id": "KPHN",
+      "path": null,
+      "sha256": "5853463ab42306aa8e39153dae13d834d1b92687c6531a2bfdacf31dfa52006b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KPHN%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 274221,
+      "id": "KPHX",
+      "path": null,
+      "sha256": "def300ebd0df495ed82645a5b8c271f3115c93f1b1facd49ca748a1661eca2a4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KPHX%20GA%20Airport%20Fact%20Sheet%2020260302.pdf"
+    },
+    {
+      "bytes": 408218,
+      "id": "KPIA",
+      "path": null,
+      "sha256": "02c9165aa59b2ae59d054592af6d463739700c496a7ac79a6166ce22dff3a3c7",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/kpia_ga_airport_fact_sheet_20251104.pdf"
+    },
+    {
+      "bytes": 399192,
+      "id": "KPIB",
+      "path": null,
+      "sha256": "b3e000e52f84a088d7c021b70a0b5b3a41fae90429da8699e06c1024b23b87ac",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/kpib_ga_airport_fact_sheet_20260305_0.pdf"
+    },
+    {
+      "bytes": 354101,
+      "id": "KPIE",
+      "path": null,
+      "sha256": "39ac064299599f37402c169d5ac02465abe2d76bf0a6ad0530209255694e30a6",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-05/kpie_ga_airport_fact_sheet_20250522.pdf"
+    },
+    {
+      "bytes": 297734,
+      "id": "KPIT",
+      "path": null,
+      "sha256": "0f2038e695128a0e0f9b8bb2f2ddca1087f650820b742d022230610dee1f20a2",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KPIT%20GA%20Airport%20Fact%20Sheet%2020260218.pdf"
+    },
+    {
+      "bytes": 441746,
+      "id": "KPNN",
+      "path": null,
+      "sha256": "645e8a67b61c7bc2eac5f00d34156adbe18fcc20972429891bef9d299bbdab61",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KPNN%20GA%20Airport%20Fact%20Sheet%20%20%2020260219.pdf"
+    },
+    {
+      "bytes": 299169,
+      "id": "KPNS",
+      "path": null,
+      "sha256": "63a1ddd821ab97d800825ec262317b82a6c2c0d9b73578e0a75ddfe9bb5856f7",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KPNS%20GA%20Airport%20Fact%20Sheet%2020251209.pdf"
+    },
+    {
+      "bytes": 353250,
+      "id": "KPQI",
+      "path": null,
+      "sha256": "54fbb5d655b3e64e3150ac04ab6818d2ec44c2bbe5297a3ceb9990197748f541",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/kpqi_ga_airport_fact_sheet_20251121.pdf"
+    },
+    {
+      "bytes": 421276,
+      "id": "KPRS",
+      "path": null,
+      "sha256": "4c1938a4c54e171e1fc760d63574e458bb459b89a0b8eb3a95675dda909e0e9c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-03/kprs_ga_airport_fact_sheet_20250311_0.pdf"
+    },
+    {
+      "bytes": 321736,
+      "id": "KPSM",
+      "path": null,
+      "sha256": "d0f01016d132b3030c97bd980c8d3cc2b5050436160243b50b6c5dddc2cc273e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KPSM%20GA%20Airport%20Fact%20Sheet%2020260226.pdf"
+    },
+    {
+      "bytes": 292465,
+      "id": "KPSP",
+      "path": null,
+      "sha256": "b96686b9952f85a6c2bf91f47a0d71467f4eef12f6af1063b9634a6ba551a48a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KPSP%20GA%20Airport%20Fact%20Sheet%2020251205.pdf"
+    },
+    {
+      "bytes": 293920,
+      "id": "KPTK",
+      "path": null,
+      "sha256": "89a1b95d1d8b4c5eb1c599e6404c18ef0bc30a1b8a8db29369b05bebb5ab92c4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-04/KPTK%20GA%20Airport%20Fact%20Sheet%2020260421.pdf"
+    },
+    {
+      "bytes": 441733,
+      "id": "KPVD",
+      "path": null,
+      "sha256": "1216a456d51e4aca6b9d895d3d8ff35af4cc0d10c9c519d3cd0a81cea4ba7847",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KPVD%20GA%20Airport%20Fact%20Sheet%2020260226.pdf"
+    },
+    {
+      "bytes": 297907,
+      "id": "KPWK",
+      "path": null,
+      "sha256": "ff5e1a1b07458578c92fce4a20d9daaa8e478773c8d75fb3be6cae117e14eacc",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KPWK%20GA%20Airport%20Fact%20Sheet%2020251218.pdf"
+    },
+    {
+      "bytes": 313382,
+      "id": "KPWM",
+      "path": null,
+      "sha256": "1a5418b8fbc83ec0ef9324c4d3a30bbf727226adf97a055a5b428d8ebc664632",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-07/KPWM%20GA%20Airport%20Fact%20Sheet%2020250721.pdf"
+    },
+    {
+      "bytes": 398158,
+      "id": "KRAC",
+      "path": null,
+      "sha256": "c3d0905b3a41afe7ce15a9831432b8be1354d1186d2d6354cf7b6f2ca7fcfa08",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/krac_ga_airport_fact_sheet_20260624.pdf"
+    },
+    {
+      "bytes": 311108,
+      "id": "KRDU",
+      "path": null,
+      "sha256": "dab09fba75ff9c329b7bbda942c12eaae8ccb09187343d996e2d685fdaef70ed",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KRDU%20GA%20Airport%20Fact%20Sheet%2020251124.pdf"
+    },
+    {
+      "bytes": 267175,
+      "id": "KRFD",
+      "path": null,
+      "sha256": "a6db854e3e217a2bb950ab542ad80afd16a73405a5f1e26f37040ed5660f77ff",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/KRFD%20GA%20Airport%20Fact%20Sheet%20%2020260123.pdf"
+    },
+    {
+      "bytes": 262917,
+      "id": "KRIC",
+      "path": null,
+      "sha256": "35178ca76bb59c6ca75ba6e96cf4852e5176f88cabb5b824b58736cae300e989",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KRIC%20GA%20Airport%20Fact%20Sheet%2020260218.pdf"
+    },
+    {
+      "bytes": 298409,
+      "id": "KRNO",
+      "path": null,
+      "sha256": "4a1a38ac1414f3882f476e871a3b4cc501842ea61873ee30c7a480b386d19486",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KRNO%20GA%20Airport%20Fact%20Sheet%2020260529.pdf"
+    },
+    {
+      "bytes": 309493,
+      "id": "KRNT",
+      "path": null,
+      "sha256": "4a046ff09f0ec3aa2df720e3756c8b1250d64a7c95b3e59fa0c96d21234c9d1f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KRNT%20GA%20Airport%20Fact%20Sheet%2020260204_1.pdf"
+    },
+    {
+      "bytes": 286885,
+      "id": "KROC",
+      "path": null,
+      "sha256": "580ebc29a6ceb999f358d4b6f548b08faed32ccdf7ec8305d7e0f2e02057de4d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-04/kroc_ga_airport_fact_sheet_20260428.pdf"
+    },
+    {
+      "bytes": 298063,
+      "id": "KROG",
+      "path": null,
+      "sha256": "b471cb34c6dbc0a7b34e241d2ec7e06068b52fcd74c3a2735424956944358b10",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KROG%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 303600,
+      "id": "KRST",
+      "path": null,
+      "sha256": "cdba6a66a356ab2a1490f6efdbd63d245f16c6acef9c5ade4ca3e972529bf4fb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KRST%20GA%20Airport%20Fact%20Sheet%2020260623.pdf"
+    },
+    {
+      "bytes": 359587,
+      "id": "KRSW",
+      "path": null,
+      "sha256": "7d3052e97b3506c34ef99d8dd0f6fc228325aa53c2ba927fb29fb3d8fb8d1d02",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KRSW%20GA%20Airport%20Fact%20Sheet%2020260308.pdf"
+    },
+    {
+      "bytes": 324935,
+      "id": "KRYY",
+      "path": null,
+      "sha256": "ab32c9e59d938363443c07a542685f72ea437edf072e5bf72b6e074aac3b9744",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KRYY%20GA%20Airport%20Fact%20Sheet%2020260311.pdf"
+    },
+    {
+      "bytes": 331292,
+      "id": "KSAN",
+      "path": null,
+      "sha256": "ddd91d2c3dc3b3e51dc65b6ba01ac7997ec65b7acf427b10f867bbabe7365456",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KSAN%20GA%20Airport%20Fact%20Sheet%2020260204.pdf"
+    },
+    {
+      "bytes": 283487,
+      "id": "KSAT",
+      "path": null,
+      "sha256": "0fd162c79afbad21b641669918d57f84415d52eb4f59e4f3f5ecbf37b192cfeb",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-05/KSAT%20GA%20Airport%20Fact%20Sheet%2020240508.pdf"
+    },
+    {
+      "bytes": 287059,
+      "id": "KSAV",
+      "path": null,
+      "sha256": "59fb34c30e00cb37487db1848ff5eda50bcda0b995ff7aec9c75f461881b9210",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KSAV%20GA%20Airport%20Fact%20Sheet%2020260218.pdf"
+    },
+    {
+      "bytes": 326896,
+      "id": "KSBD",
+      "path": null,
+      "sha256": "705c7d6d5ed73fef20e5c5388573a7e473cc357cbed23150907069e3de952ec8",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KSBD%20GA%20Airport%20Fact%20Sheet%2020251105.pdf"
+    },
+    {
+      "bytes": 444081,
+      "id": "KSBM",
+      "path": null,
+      "sha256": "ef199f396456a0f627299d93855d0d5b1b503d39a9eb6e8e4ebb143319de2eca",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/ksbm_ga_airport_fact_sheet_20260624.pdf"
+    },
+    {
+      "bytes": 332292,
+      "id": "KSBN",
+      "path": null,
+      "sha256": "25828825c856e2ff3bcaebc407960faf4f7f78b45f66ea4a811017bd0c2f8564",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-04/KSBN%20GA%20Airport%20Fact%20Sheet%2020260414.pdf"
+    },
+    {
+      "bytes": 301673,
+      "id": "KSDF",
+      "path": null,
+      "sha256": "ab0e7d40d2616a03897ad5bf67717c403f7c64bdabbe4a32eb4dbe5f61ca9428",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KSDF%20GA%20Airport%20Fact%20Sheet%2020260617.pdf"
+    },
+    {
+      "bytes": 283221,
+      "id": "KSDL",
+      "path": null,
+      "sha256": "f79d82358fea8ab6854b5a3c84d5b2e10a98d00c07149e01247ef4cfd1050eb4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KSDL%20GA%20Airport%20Fact%20Sheet%2020260302.pdf"
+    },
+    {
+      "bytes": 251854,
+      "id": "KSDM",
+      "path": null,
+      "sha256": "67cf852428cf86e971fc649b1e03e7c821cb8559e4a4211ad4dfd558f9d55e50",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KSDM%20GA%20Airport%20Fact%20Sheet%2020260204.pdf"
+    },
+    {
+      "bytes": 327289,
+      "id": "KSEA",
+      "path": null,
+      "sha256": "f0176446bd1612c895b8639dd2c1fefe9b9a40cfa18b858ac1fcfc3af9bc69ae",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KSEA%20GA%20Airport%20Fact%20Sheet%2020260511.pdf"
+    },
+    {
+      "bytes": 482721,
+      "id": "KSFB",
+      "path": null,
+      "sha256": "35aa17abe1b532b4ff97af0219e27ccb21267a055994edd75d63216ece936960",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KSFB%20GA%20Airport%20Fact%20Sheet%2020260506.pdf"
+    },
+    {
+      "bytes": 536882,
+      "id": "KSFF",
+      "path": null,
+      "sha256": "54c9c579aa40a647ce17fa6ec03b345722cbf21067e6ec9873e6276cd1af6f6e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/ksff_ga_airport_fact_sheet_20260514.pdf"
+    },
+    {
+      "bytes": 289481,
+      "id": "KSFO",
+      "path": null,
+      "sha256": "2f12492dd5473cded814d03582273939af730c41705917b7da882e7525ab4a6a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/KSFO%20GA%20Airport%20Fact%20Sheet%2020260528.pdf"
+    },
+    {
+      "bytes": 455931,
+      "id": "KSGF",
+      "path": null,
+      "sha256": "77b32bfe7068a70eab41236ae47b9b251d34cb057480908826b3d5d9c82be575",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/ksgf_ga_airport_fact_sheet_20251118.pdf"
+    },
+    {
+      "bytes": 288813,
+      "id": "KSGJ",
+      "path": null,
+      "sha256": "7cac042c5650160727c4a5bcc6998717abb3c7d6e30eb9b5668d50ea29df97b4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KSGJ%20GA%20Airport%20Fact%20Sheet%2020251205.pdf"
+    },
+    {
+      "bytes": 524414,
+      "id": "KSHV",
+      "path": null,
+      "sha256": "9c2722febd7ceb5d22c3785cf815dc16b305728988c7d2084ed6b7e8a907f17f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/kshv_ga_airport_fact_sheet_20260615.pdf"
+    },
+    {
+      "bytes": 290034,
+      "id": "KSJC",
+      "path": null,
+      "sha256": "d2de2667dc91eb5b3e2427b7c30d110bd0cb5569d8cb6a1495546d48659d9d3c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KSJC%20GA%20Airport%20Fact%20Sheet%2020260209.pdf"
+    },
+    {
+      "bytes": 325383,
+      "id": "KSLC",
+      "path": null,
+      "sha256": "4599fb3ee87d6d35a8534df16f765a5d81e658765b20522e325f45701e77a74b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KSLC%20GA%20Airport%20Fact%20Sheet%2020260318.pdf"
+    },
+    {
+      "bytes": 626859,
+      "id": "KSMF",
+      "path": null,
+      "sha256": "e751dc156408aeb78407e9160304efad74d2f5a71f1269bf16d7a4290ad0af73",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/ksmf_ga_airport_fact_sheet_20260518.pdf"
+    },
+    {
+      "bytes": 352017,
+      "id": "KSRQ",
+      "path": null,
+      "sha256": "9653c9ffb12f612fd5a0fc1f5a2b8b51aed6d9b96462eab1b1a1601045766a12",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/KSRQ%20GA%20Airport%20Fact%20Sheet%2020251028.pdf"
+    },
+    {
+      "bytes": 411174,
+      "id": "KSSI",
+      "path": null,
+      "sha256": "026e2d063cbf01fa0107d3111774b0f63decfc966a9e55a0c6affec611b20958",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/kssi_ga_airport_fact_sheet_20260514.pdf"
+    },
+    {
+      "bytes": 259754,
+      "id": "KSTL",
+      "path": null,
+      "sha256": "52c945ecfcf5a49247c931c0196c15bbf40998d5dfc0a76418d033cfb092371c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/KSTL%20GA%20Airport%20Fact%20Sheet%2020260624.pdf"
+    },
+    {
+      "bytes": 295296,
+      "id": "KSTP",
+      "path": null,
+      "sha256": "91376af4aa71d94c0f26e4a98c111efc3c8a6f5d6ec8840d659cb4079e7e02da",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KSTP%20GA%20Airport%20Fact%20Sheet%2020251024.pdf"
+    },
+    {
+      "bytes": 292137,
+      "id": "KSUA",
+      "path": null,
+      "sha256": "c0a74483e23f3b2b5307129adb6adab8aa97a1df8c1765a00dddc44f7767b44a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KSUA%20GA%20Airport%20Fact%20Sheet%2020251113.pdf"
+    },
+    {
+      "bytes": 323518,
+      "id": "KSUS",
+      "path": null,
+      "sha256": "80a6145f8f84af43f6147341481db096cde06cc28add1a78d855ffc41ac5c60b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-02/KSUS%20GA%20Airport%20Fact%20Sheet%2020260226.pdf"
+    },
+    {
+      "bytes": 330291,
+      "id": "KSWF",
+      "path": null,
+      "sha256": "0027cb9a059a20a9a8814dd4412c8e65f6adc02ec38edb8b47d5dadd38e006fc",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KSWF%20GA%20Airport%20Fact%20Sheet%2020260316.pdf"
+    },
+    {
+      "bytes": 250245,
+      "id": "KSYR",
+      "path": null,
+      "sha256": "fb33eba57f8d9f8e229d224e937e5f0fb6b666be191f9c9def32bb44531ab28b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KSYR%20GA%20Airport%20Fact%20Sheet%2020260324.pdf"
+    },
+    {
+      "bytes": 307551,
+      "id": "KTEB",
+      "path": null,
+      "sha256": "2ce035b362d7f4fcc5f87ff72c8f0a35498a354cf20a013272b8822d429f3c59",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KTEB%20GA%20Airport%20Fact%20Sheet%2020251201.pdf"
+    },
+    {
+      "bytes": 263772,
+      "id": "KTKI",
+      "path": null,
+      "sha256": "bec2f5cc23a9d28b1a5aa185bd713d51c5ce6f0bc3c66199a7918dc2fb61a25c",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KTKI%20GA%20Airport%20Fact%20Sheet%2020251105.pdf"
+    },
+    {
+      "bytes": 284969,
+      "id": "KTMB",
+      "path": null,
+      "sha256": "7bb7cee632f26b706a6a1d199da21d73950ebb16421db8d05bb335c120a7f5c4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KTMB%20GA%20Airport%20Fact%20Sheet%2020251208.pdf"
+    },
+    {
+      "bytes": 298156,
+      "id": "KTOL",
+      "path": null,
+      "sha256": "19a14a509bdbedea1fb05850d90e19186d493d3dd5af6d735e6c97b8948b6a8d",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/KTOL%20GA%20Airport%20Fact%20Sheet%2020260303.pdf"
+    },
+    {
+      "bytes": 339603,
+      "id": "KTPA",
+      "path": null,
+      "sha256": "9f350d5ab2f52d718ebeb406ecfc8ce7d79b5ef81b9be8128657a4a7466b5582",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-05/ktpa_ga_airport_fact_sheet_20240529.pdf"
+    },
+    {
+      "bytes": 301924,
+      "id": "KTUL",
+      "path": null,
+      "sha256": "c84777b18cc818b139dea2b094aaad941717caabc0396ec1350d409ab45c156a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KTUL%20GA%20Airport%20Fact%20Sheet%2020251104.pdf"
+    },
+    {
+      "bytes": 302518,
+      "id": "KTUS",
+      "path": null,
+      "sha256": "17bc24c08e43f5e7b4795699ee41d5bf89da3b225f0cff9df3a3d00d7dd94c10",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/KTUS%20GA%20Airport%20Fact%20Sheet%2020251118.pdf"
+    },
+    {
+      "bytes": 292040,
+      "id": "KTXW",
+      "path": null,
+      "sha256": "8c827251ab25d8a356a8199afcd22e8fb4f984b2a539481be7d1e3468e8384c4",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KTXW%20GA%20Airport%20Fact%20Sheet%2020251218.pdf"
+    },
+    {
+      "bytes": 481239,
+      "id": "KTYS",
+      "path": null,
+      "sha256": "4d91e21edcc75a0b6f39ea1cc6367cfd21160301c5f5479db742aabf8b74f728",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/ktys_ga_airport_fact_sheet_20260311.pdf"
+    },
+    {
+      "bytes": 300998,
+      "id": "KUGN",
+      "path": null,
+      "sha256": "cd3cc1554df44716df512a9f5285968b1fc9f7d73024867bf0e25ab3b3cef912",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KUGN%20GA%20Airport%20Fact%20Sheet%2020251211.pdf"
+    },
+    {
+      "bytes": 457344,
+      "id": "KVCV",
+      "path": null,
+      "sha256": "d684a81bfd041c6e2b52e74bdc7d616fe3475c57de66825d861a620eb04d6f12",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-08/KVCV%20GA%20Airport%20Fact%20Sheet%2020260818.pdf"
+    },
+    {
+      "bytes": 314514,
+      "id": "KVNY",
+      "path": null,
+      "sha256": "add91d8875ae6712997337ed6d58e0f515b6188dd7d6531eda82d0fc02fcd68a",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/KVNY%20GA%20Airport%20Fact%20Sheet%2020260129_0.pdf"
+    },
+    {
+      "bytes": 290652,
+      "id": "KVRB",
+      "path": null,
+      "sha256": "bc99ac303d3a0e85a15c6422230e1281408023c386b1094a9fa1cdc990364e4f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-08/KVRB%20GA%20Airport%20Fact%20Sheet%2020260827.pdf"
+    },
+    {
+      "bytes": 326590,
+      "id": "KXWA",
+      "path": null,
+      "sha256": "af47e71ed86c6232a5b383efbb5bd0f43596105fb44db4274b58fcb495d86507",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/KXWA%20GA%20Airport%20Fact%20Sheet%2020251202.pdf"
+    },
+    {
+      "bytes": 288108,
+      "id": "KYIP",
+      "path": null,
+      "sha256": "aa51802a71618e8a0f4ba4662a53629d47bbc772274505b00177779e7d404205",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-04/KYIP%20GA%20Airport%20Fact%20Sheet%2020260421.pdf"
+    },
+    {
+      "bytes": 259634,
+      "id": "PAFA",
+      "path": null,
+      "sha256": "2159570b28be796f0a76622cbc5a1f0bf40efe5b0f2f2bf83981566c53ad6023",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/PAFA%20GA%20Airport%20Fact%20Sheet%2020260601.pdf"
+    },
+    {
+      "bytes": 506544,
+      "id": "PAGY",
+      "path": null,
+      "sha256": "5fc18993cf599eb459340e890ee855627540ad64cedc644758d8196b1c02bff8",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/pagy_ga_airport_fact_sheet_20260611.pdf"
+    },
+    {
+      "bytes": 392315,
+      "id": "PAJN",
+      "path": null,
+      "sha256": "2a3d024998df1f56357af6c93d1ba3c46b89ec2d2e8e9b8b87a0691e69e5d7d0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/pajn_ga_airport_fact_sheet_20251230.pdf"
+    },
+    {
+      "bytes": 260153,
+      "id": "PAKT",
+      "path": null,
+      "sha256": "c7c3242b306f4319abf9154cc03e0813d665740c25ffb08a2841f2e2b7f623fd",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-10/PAKT%20GA%20Airport%20Fact%20Sheet%2020251022.pdf"
+    },
+    {
+      "bytes": 284760,
+      "id": "PANC",
+      "path": null,
+      "sha256": "6c1158526038fc561745232e72d4160367591e77cd8622e9d95d0c804e3faec0",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/PANC%20GA%20Airport%20Fact%20Sheet%2020260601.pdf"
+    },
+    {
+      "bytes": 377403,
+      "id": "PAOR",
+      "path": null,
+      "sha256": "fc1862b87166572a0e8453e832351ca3545080b1a67081086d54e8f8d920a904",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/PAOR%20GA%20Airport%20Fact%20Sheet%2020260302.pdf"
+    },
+    {
+      "bytes": 300733,
+      "id": "PHKO",
+      "path": null,
+      "sha256": "e3ceee82add3d34b4f5c1f6a217221382ddc17623d5a2dbe40ff1838a3db35b5",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-06/PHKO%20GA%20Airport%20Fact%20Sheet%2020260626_0.pdf"
+    },
+    {
+      "bytes": 385794,
+      "id": "PHLI",
+      "path": null,
+      "sha256": "0bd4c691912072526b2380a633b3d905455ac77f00022831b5e3fa6fec2faa83",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/phli_ga_airport_fact_sheet_20260327.pdf"
+    },
+    {
+      "bytes": 336629,
+      "id": "PHNL",
+      "path": null,
+      "sha256": "3d1a9322d778158be5b73f85488ba152a1b9bf71bd007bdddd2e69725398f40b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-11/PHNL%20GA%20Airport%20Fact%20Sheet%2020251124.pdf"
+    },
+    {
+      "bytes": 313582,
+      "id": "PHOG",
+      "path": null,
+      "sha256": "f5d7f0c516d58a8e784bd0042e05f698f25bd76fef0b1a526a459c9eefc58e7f",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-03/PHOG%20GA%20Airport%20Fact%20Sheet%2020260325.pdf"
+    },
+    {
+      "bytes": 450578,
+      "id": "PHTO",
+      "path": null,
+      "sha256": "b261a7ef5d462b2fbb09be505d170112fd82e51db0cc04f2d4430bd028b03a42",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-01/phto_ga_airport_fact_sheet_20260109.pdf"
+    },
+    {
+      "bytes": 398156,
+      "id": "TIST",
+      "path": null,
+      "sha256": "831a55d17daf49246836860c61a4beede8c34cd64fb9673fd91cbe6afe87b356",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-12/tist_ga_airport_fact_sheet_20251230.pdf"
+    },
+    {
+      "bytes": 396566,
+      "id": "TISX",
+      "path": null,
+      "sha256": "3f213c9bdb56fb632a341d76fec8613d0ebec1331172d47316f05bf8c2f08ffc",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/tisx_ga_airport_fact_sheet_20250124.pdf"
+    },
+    {
+      "bytes": 484107,
+      "id": "TJBQ",
+      "path": null,
+      "sha256": "d661e80bc256377095fff11aa12efcad8cdc7c1224f08d72fe1543d0cbe1f8c9",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2024-07/tjbq_ga_airport_fact_sheet_20240725_0.pdf"
+    },
+    {
+      "bytes": 464738,
+      "id": "TJCP",
+      "path": null,
+      "sha256": "412a8f2898c388a57ebf326c14af97b08622ee4263af5ae257ef1df92e5fdd6e",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/tjcp_ga_airport_fact_sheet_20250124.pdf"
+    },
+    {
+      "bytes": 309564,
+      "id": "TJIG",
+      "path": null,
+      "sha256": "f3c39db8bb4456b72ccc7e9c830159105a2c06d2d68cc436efddf2c5ca456770",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2026-05/TJIG%20GA%20Airport%20Fact%20Sheet%2020260527.pdf"
+    },
+    {
+      "bytes": 780560,
+      "id": "TJPS",
+      "path": null,
+      "sha256": "e82dcb4c8a1bf2707b02eb5d64e9128d97844e69bf808f8b08b15fa60768527b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/tjps_ga_airport_fact_sheet_20250124.pdf"
+    },
+    {
+      "bytes": 506137,
+      "id": "TJRV",
+      "path": null,
+      "sha256": "df381f7ac8a69f8d43d1c07d701e0f6b9dd873200dee76a0d4537455ed2d4d23",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/tjrv_ga_airport_fact_sheet_20250124.pdf"
+    },
+    {
+      "bytes": 391286,
+      "id": "TJSJ",
+      "path": null,
+      "sha256": "de8d9a9cf196b146d18cb5d1120c6d8b50f1cfefa233e01749b16bf4048d5a3b",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/assets/documents/2024-Apr/TJSJ%20GA%20Airport%20Fact%20Sheet%2020240417.pdf"
+    },
+    {
+      "bytes": 497929,
+      "id": "TJVQ",
+      "path": null,
+      "sha256": "70239aba485fcedce766d732d60051fc6b5b09c13ea9615dbc31e11600765b35",
+      "sourceURL": "https://www.cbp.gov/sites/default/files/2025-01/tjvq_ga_airport_fact_sheet_20250124.pdf"
+    }
+  ],
+  "kind": "real",
+  "notes": "Only airports with an official cbp.gov fact sheet; every field checked against the PDF.",
+  "publishedAt": "2026-10-10T03:08:37Z",
+  "schemaVersion": 1,
+  "totalDocumentBytes": 101579256
+}
